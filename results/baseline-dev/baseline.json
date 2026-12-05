@@ -1,0 +1,25 @@
+{
+ "dataset": "slam",
+ "battles": 2858,
+ "models": 11,
+ "ties": 544,
+ "triples": 120,
+ "preserved_share": {
+  "bradley_terry": 0.5666666666666667,
+  "elo_k32_file_order": 0.425,
+  "elo_k2.285_mean_of_100_orders": 0.525,
+  "copeland_reference": 0.375
+ },
+ "preserved_count": {
+  "bradley_terry": 68,
+  "elo_k32_file_order": 51,
+  "elo_k2.285_mean_of_100_orders": 63,
+  "copeland_reference": 45
+ },
+ "elo_k2.285_single_order_share": {
+  "min": 0.3,
+  "max": 0.5833333333333334,
+  "mean": 0.45958333333333334
+ },
+ "seconds": 0.14
+}

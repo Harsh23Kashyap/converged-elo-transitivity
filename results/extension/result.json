@@ -1,0 +1,463 @@
+{
+ "settings": {
+  "bootstrap": 50,
+  "bootstrap_seed": 1,
+  "fit_seed": 0,
+  "paper_elo_k": 0.825,
+  "paper_elo_orders": 100,
+  "epochs": 30,
+  "k0": 8.0,
+  "average_last": 10
+ },
+ "models": 57,
+ "battles": 244978,
+ "full_data": {
+  "triples": 10714,
+  "preserved": {
+   "bradley_terry": 8281,
+   "paper_elo": 8059,
+   "converged_elo": 8266
+  },
+  "log_likelihood": {
+   "bradley_terry": -161138.00796059074,
+   "converged_elo": -161139.4753348316
+  },
+  "kendall_tau_converged_vs_bt": 0.9962406015037594,
+  "discordant": {
+   "converged_only": 22,
+   "bradley_terry_only": 37
+  },
+  "share": {
+   "bradley_terry": 0.7729139443718499,
+   "paper_elo": 0.752193391823782,
+   "converged_elo": 0.771513907037521
+  }
+ },
+ "mechanism_check_passed": true,
+ "primary": {
+  "endpoint": "converged_elo share minus bradley_terry share",
+  "point": -0.0014000373343289185,
+  "bootstrap_mean": -0.0006764025995668743,
+  "ci95": [
+   -0.014353338091093553,
+   0.009829215921889255
+  ],
+  "margin": 0.02,
+  "failed_replicates": 0,
+  "verdict": "supports H: equivalent within 2 points"
+ },
+ "secondary": {
+  "bt_minus_paper_elo_ci95": [
+   -0.0047384815203533855,
+   0.02481068431951406
+  ],
+  "replicates_bt_above_paper_elo": 45,
+  "table1_arena_reported": {
+   "bradley_terry": 0.7729,
+   "elo": 0.6824
+  }
+ },
+ "replicates": [
+  {
+   "replicate": 0,
+   "triples": 10313,
+   "failed": false,
+   "bradley_terry": 0.7277222922524968,
+   "paper_elo": 0.7188015126539319,
+   "converged_elo": 0.7214195675361195
+  },
+  {
+   "replicate": 1,
+   "triples": 10470,
+   "failed": false,
+   "bradley_terry": 0.7257879656160459,
+   "paper_elo": 0.7306590257879656,
+   "converged_elo": 0.7250238777459408
+  },
+  {
+   "replicate": 2,
+   "triples": 10259,
+   "failed": false,
+   "bradley_terry": 0.7104980992299444,
+   "paper_elo": 0.7103031484550151,
+   "converged_elo": 0.7073788868310752
+  },
+  {
+   "replicate": 3,
+   "triples": 10366,
+   "failed": false,
+   "bradley_terry": 0.7480223808605055,
+   "paper_elo": 0.7400154350762107,
+   "converged_elo": 0.7332625892340343
+  },
+  {
+   "replicate": 4,
+   "triples": 10334,
+   "failed": false,
+   "bradley_terry": 0.7329204567447262,
+   "paper_elo": 0.7067931101219276,
+   "converged_elo": 0.7328236887942713
+  },
+  {
+   "replicate": 5,
+   "triples": 10221,
+   "failed": false,
+   "bradley_terry": 0.7063888073574014,
+   "paper_elo": 0.701496918109774,
+   "converged_elo": 0.7097152920457881
+  },
+  {
+   "replicate": 6,
+   "triples": 10245,
+   "failed": false,
+   "bradley_terry": 0.7412396290873597,
+   "paper_elo": 0.7367496339677891,
+   "converged_elo": 0.736066373840898
+  },
+  {
+   "replicate": 7,
+   "triples": 10246,
+   "failed": false,
+   "bradley_terry": 0.7202810853015811,
+   "paper_elo": 0.7148155377708374,
+   "converged_elo": 0.7174507124731603
+  },
+  {
+   "replicate": 8,
+   "triples": 10176,
+   "failed": false,
+   "bradley_terry": 0.7399764150943396,
+   "paper_elo": 0.7341784591194969,
+   "converged_elo": 0.7379127358490566
+  },
+  {
+   "replicate": 9,
+   "triples": 10308,
+   "failed": false,
+   "bradley_terry": 0.7342840512223515,
+   "paper_elo": 0.7140085370585952,
+   "converged_elo": 0.7347691113698098
+  },
+  {
+   "replicate": 10,
+   "triples": 10399,
+   "failed": false,
+   "bradley_terry": 0.7174728339263391,
+   "paper_elo": 0.7000673141648236,
+   "converged_elo": 0.7215116838157515
+  },
+  {
+   "replicate": 11,
+   "triples": 10588,
+   "failed": false,
+   "bradley_terry": 0.7494333207404609,
+   "paper_elo": 0.744333207404609,
+   "converged_elo": 0.7526445032111825
+  },
+  {
+   "replicate": 12,
+   "triples": 10294,
+   "failed": false,
+   "bradley_terry": 0.7482028366038469,
+   "paper_elo": 0.7413056149213134,
+   "converged_elo": 0.7523800272003108
+  },
+  {
+   "replicate": 13,
+   "triples": 10363,
+   "failed": false,
+   "bradley_terry": 0.7304834507382032,
+   "paper_elo": 0.715236900511435,
+   "converged_elo": 0.7299044678181994
+  },
+  {
+   "replicate": 14,
+   "triples": 10454,
+   "failed": false,
+   "bradley_terry": 0.7583700019131433,
+   "paper_elo": 0.7417256552515783,
+   "converged_elo": 0.756074229959824
+  },
+  {
+   "replicate": 15,
+   "triples": 10193,
+   "failed": false,
+   "bradley_terry": 0.7215736289610517,
+   "paper_elo": 0.7080349259295595,
+   "converged_elo": 0.722064161679584
+  },
+  {
+   "replicate": 16,
+   "triples": 10340,
+   "failed": false,
+   "bradley_terry": 0.7364603481624759,
+   "paper_elo": 0.7330754352030948,
+   "converged_elo": 0.740715667311412
+  },
+  {
+   "replicate": 17,
+   "triples": 10136,
+   "failed": false,
+   "bradley_terry": 0.7333267561168114,
+   "paper_elo": 0.7231649565903709,
+   "converged_elo": 0.7432912391475928
+  },
+  {
+   "replicate": 18,
+   "triples": 10359,
+   "failed": false,
+   "bradley_terry": 0.7411912346751617,
+   "paper_elo": 0.7365575827782604,
+   "converged_elo": 0.7419635099913119
+  },
+  {
+   "replicate": 19,
+   "triples": 10339,
+   "failed": false,
+   "bradley_terry": 0.724247993036077,
+   "paper_elo": 0.7149627623561273,
+   "converged_elo": 0.724247993036077
+  },
+  {
+   "replicate": 20,
+   "triples": 10322,
+   "failed": false,
+   "bradley_terry": 0.7199186204223987,
+   "paper_elo": 0.7198217399728735,
+   "converged_elo": 0.7231156752567331
+  },
+  {
+   "replicate": 21,
+   "triples": 10600,
+   "failed": false,
+   "bradley_terry": 0.7072641509433962,
+   "paper_elo": 0.704811320754717,
+   "converged_elo": 0.715754716981132
+  },
+  {
+   "replicate": 22,
+   "triples": 10242,
+   "failed": false,
+   "bradley_terry": 0.6973247412614724,
+   "paper_elo": 0.6873657488771724,
+   "converged_elo": 0.6934192540519429
+  },
+  {
+   "replicate": 23,
+   "triples": 10166,
+   "failed": false,
+   "bradley_terry": 0.6848317922486721,
+   "paper_elo": 0.6770607908715326,
+   "converged_elo": 0.6792248672044069
+  },
+  {
+   "replicate": 24,
+   "triples": 10393,
+   "failed": false,
+   "bradley_terry": 0.7201000673530261,
+   "paper_elo": 0.7109592995285288,
+   "converged_elo": 0.7216395650918888
+  },
+  {
+   "replicate": 25,
+   "triples": 10178,
+   "failed": false,
+   "bradley_terry": 0.7323639221851052,
+   "paper_elo": 0.7220475535468658,
+   "converged_elo": 0.734328944782865
+  },
+  {
+   "replicate": 26,
+   "triples": 10420,
+   "failed": false,
+   "bradley_terry": 0.7193857965451056,
+   "paper_elo": 0.722168905950096,
+   "converged_elo": 0.7242802303262956
+  },
+  {
+   "replicate": 27,
+   "triples": 10471,
+   "failed": false,
+   "bradley_terry": 0.7272466813102856,
+   "paper_elo": 0.7228535956451151,
+   "converged_elo": 0.7284882055200076
+  },
+  {
+   "replicate": 28,
+   "triples": 10294,
+   "failed": false,
+   "bradley_terry": 0.6858364095589664,
+   "paper_elo": 0.6714591023897416,
+   "converged_elo": 0.6831163784728969
+  },
+  {
+   "replicate": 29,
+   "triples": 10137,
+   "failed": false,
+   "bradley_terry": 0.7402584591101904,
+   "paper_elo": 0.734832790766499,
+   "converged_elo": 0.7523922264969912
+  },
+  {
+   "replicate": 30,
+   "triples": 10354,
+   "failed": false,
+   "bradley_terry": 0.7210739810701178,
+   "paper_elo": 0.7085184469770137,
+   "converged_elo": 0.727834653274097
+  },
+  {
+   "replicate": 31,
+   "triples": 10276,
+   "failed": false,
+   "bradley_terry": 0.7108797197353056,
+   "paper_elo": 0.7151615414558193,
+   "converged_elo": 0.7189567925262749
+  },
+  {
+   "replicate": 32,
+   "triples": 10022,
+   "failed": false,
+   "bradley_terry": 0.7165236479744562,
+   "paper_elo": 0.703851526641389,
+   "converged_elo": 0.7134304530033926
+  },
+  {
+   "replicate": 33,
+   "triples": 10335,
+   "failed": false,
+   "bradley_terry": 0.7104983067247218,
+   "paper_elo": 0.7112723754233188,
+   "converged_elo": 0.7128205128205128
+  },
+  {
+   "replicate": 34,
+   "triples": 10379,
+   "failed": false,
+   "bradley_terry": 0.7193371230369014,
+   "paper_elo": 0.7039213797090278,
+   "converged_elo": 0.7197225166200982
+  },
+  {
+   "replicate": 35,
+   "triples": 10308,
+   "failed": false,
+   "bradley_terry": 0.7193441986806364,
+   "paper_elo": 0.7083818393480792,
+   "converged_elo": 0.7099340318199456
+  },
+  {
+   "replicate": 36,
+   "triples": 10146,
+   "failed": false,
+   "bradley_terry": 0.70816085156712,
+   "paper_elo": 0.7157500492805047,
+   "converged_elo": 0.7175241474472699
+  },
+  {
+   "replicate": 37,
+   "triples": 10431,
+   "failed": false,
+   "bradley_terry": 0.7445115521043045,
+   "paper_elo": 0.7366503690921292,
+   "converged_elo": 0.7458537053015051
+  },
+  {
+   "replicate": 38,
+   "triples": 10488,
+   "failed": false,
+   "bradley_terry": 0.731788710907704,
+   "paper_elo": 0.7248283752860412,
+   "converged_elo": 0.7272120518688024
+  },
+  {
+   "replicate": 39,
+   "triples": 10058,
+   "failed": false,
+   "bradley_terry": 0.7205209783257108,
+   "paper_elo": 0.719924438258103,
+   "converged_elo": 0.7134619208590177
+  },
+  {
+   "replicate": 40,
+   "triples": 10369,
+   "failed": false,
+   "bradley_terry": 0.7291927861896036,
+   "paper_elo": 0.7127013212460218,
+   "converged_elo": 0.7311216124987945
+  },
+  {
+   "replicate": 41,
+   "triples": 10307,
+   "failed": false,
+   "bradley_terry": 0.739982536140487,
+   "paper_elo": 0.7082565246919569,
+   "converged_elo": 0.739982536140487
+  },
+  {
+   "replicate": 42,
+   "triples": 10398,
+   "failed": false,
+   "bradley_terry": 0.7256203115983844,
+   "paper_elo": 0.7250432775533756,
+   "converged_elo": 0.7163877668782458
+  },
+  {
+   "replicate": 43,
+   "triples": 10123,
+   "failed": false,
+   "bradley_terry": 0.7093746912970463,
+   "paper_elo": 0.6981132075471698,
+   "converged_elo": 0.7010767559024005
+  },
+  {
+   "replicate": 44,
+   "triples": 10246,
+   "failed": false,
+   "bradley_terry": 0.7522935779816514,
+   "paper_elo": 0.7385321100917431,
+   "converged_elo": 0.7376537185243022
+  },
+  {
+   "replicate": 45,
+   "triples": 10474,
+   "failed": false,
+   "bradley_terry": 0.6877983578384571,
+   "paper_elo": 0.6815925147985488,
+   "converged_elo": 0.6744319266755776
+  },
+  {
+   "replicate": 46,
+   "triples": 10295,
+   "failed": false,
+   "bradley_terry": 0.731617289946576,
+   "paper_elo": 0.7247207382224381,
+   "converged_elo": 0.731617289946576
+  },
+  {
+   "replicate": 47,
+   "triples": 10362,
+   "failed": false,
+   "bradley_terry": 0.7250530785562632,
+   "paper_elo": 0.7112526539278131,
+   "converged_elo": 0.731615518239722
+  },
+  {
+   "replicate": 48,
+   "triples": 10258,
+   "failed": false,
+   "bradley_terry": 0.7326964320530318,
+   "paper_elo": 0.7155390914408267,
+   "converged_elo": 0.7229479430688244
+  },
+  {
+   "replicate": 49,
+   "triples": 10384,
+   "failed": false,
+   "bradley_terry": 0.7284283513097073,
+   "paper_elo": 0.712153312788906,
+   "converged_elo": 0.723324345146379
+  }
+ ],
+ "seconds": 608.3
+}

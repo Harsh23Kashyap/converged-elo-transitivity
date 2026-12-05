@@ -1,0 +1,88 @@
+{
+  "paper": {
+    "title": "Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat",
+    "version": "arXiv 2411.14483v2",
+    "url": "https://arxiv.org/abs/2411.14483v2",
+    "pdf_sha256": "6c86c46db3b7096a33ffb6ad9827c623468bc54ffc191956248a1b9956e16d1b"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background (Elo, Bradley-Terry, Glicko, Markov chain definitions)",
+    "3 Desirable Properties of Ranking System (3.1 Transitivity, Definition 3.1)",
+    "4 Evaluating Ranking Algorithms: 4.1 Datasets, 4.2 Preserving Transitivity, Table 1",
+    "4.3 Prediction Accuracy and Table 2 (read for context)",
+    "Limitations",
+    "Appendix: non-transitivity statistic (Kendall test) and its table"
+  ],
+  "pages_total": 15,
+  "pages_read": 6,
+  "pages_skimmed": 9,
+  "figures_total": 9,
+  "figures_inspected": [
+    "Table 1 (transitivity preserved, Arena and SLAM), read from the LaTeX source",
+    "Table 2 (F1 prediction accuracy), read from the LaTeX source"
+  ],
+  "code": {
+    "repo": "https://github.com/daynauth/elo_paper",
+    "commit": "a6a7d768ab8d0f2f0d88e86ef9fafe796d7b573a",
+    "license": "none (no LICENSE file)",
+    "files_read": [
+      {
+        "path": "transitivity.py",
+        "lines": 174
+      },
+      {
+        "path": "algorithms/elo.py",
+        "lines": 93
+      },
+      {
+        "path": "algorithms/bradterry.py",
+        "lines": 143
+      },
+      {
+        "path": "utils.py",
+        "lines": 46
+      },
+      {
+        "path": "data_loader.py",
+        "lines": 68
+      },
+      {
+        "path": "main.py",
+        "lines": 15
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "algorithms/glicko.py",
+      "reason": "Glicko is not in the reproduced pair (Elo and Bradley-Terry)"
+    },
+    {
+      "path": "algorithms/markov.py",
+      "reason": "Markov chain is not in the reproduced pair"
+    },
+    {
+      "path": "prediction.py",
+      "reason": "prediction accuracy (Table 2) is not the reproduced result"
+    },
+    {
+      "path": "elo_sensitivity.py",
+      "reason": "sensitivity study is not the reproduced result"
+    },
+    {
+      "path": "paper sections 4.4 onward, Discussion, Related Work, appendix F1 and sensitivity figures",
+      "reason": "skimmed at express depth; nothing is claimed from them"
+    }
+  ],
+  "open_questions": [
+    "Which Elo K and how many permutations produced Table 1? utils.py defaults to K=0.825 (Arena) and K=2.285 (SLAM); transitivity.py uses K=32 with one pass; the paper text does not say.",
+    "Is a triple counted once per ordered (i, j, k) with p_ij, p_jk, p_ik all above 0.5, as in calculate_transitive_triads? The scoring code is commented out and reads a CSV (data/<dataset>_rank_comparison.csv) that is not in the repository.",
+    "Ties: get_p_matrix ignores ties and sets p to 0.5 for unplayed pairs, so pairs at exactly 0.5 are not wins. Is that the paper's rule?",
+    "Was Bradley-Terry in Table 1 the plain or the weighted logistic fit?",
+    "Page split is estimated from the LaTeX source sections, not from viewing each PDF page; the PDF has 15 page objects.",
+    "figures_total counts figure environments in the LaTeX source (9); some may be commented out and not rendered."
+  ]
+}

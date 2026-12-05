@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-105-prefs"],
+  "steps": [
+    {"name": "pick resample 7", "actions": [{"click": "[data-rep='7']"}], "expect": [{"text": ["#sheet-title", "Resample 7"]}]},
+    {"name": "compare with resample 3", "actions": [{"select": ["#compare", "3"]}], "expect": [{"text": ["#compare-out", "resample 3"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-rep='12']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

@@ -1,0 +1,553 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the full Chatbot Arena file (57 models, 244,978 battles), 10,714 ordered triples are transitive.",
+   "display_values": [
+    "57",
+    "244,978",
+    "10,714"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Converged Elo preserved 8,266 of 10,714 triples (77.15%); Bradley-Terry, the control, preserved 8,281 of 10,714 (77.29%).",
+   "display_values": [
+    "8,266",
+    "10,714",
+    "77.15%",
+    "8,281",
+    "77.29%"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The difference is -0.14 points, with a bootstrap 95% interval of [-1.44, +0.98] points over 50 of 50 replicates.",
+   "display_values": [
+    "-0.14",
+    "95%",
+    "-1.44",
+    "+0.98",
+    "50"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The result is inconclusive at the registered precision: the interval sits inside the 2 point margin, but its half-width of 1.21 points is above the 1 point floor.",
+   "display_values": [
+    "2",
+    "1.21",
+    "1"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The two rankings have a Kendall tau of 0.996 and disagree on 59 triples: 22 preserved only by converged Elo and 37 only by Bradley-Terry.",
+   "display_values": [
+    "0.996",
+    "59",
+    "22",
+    "37"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The converged Elo ratings reach a Bradley-Terry log-likelihood within about 0.0009% of the maximum.",
+   "display_values": [
+    "0.0009%"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "With the authors' K = 0.825, our Elo rebuild preserved 8,059 of 10,714 triples (75.22%) against 68.24% in Table 1, so it does not match the paper's Arena Elo setup.",
+   "display_values": [
+    "0.825",
+    "8,059",
+    "10,714",
+    "75.22%",
+    "68.24%",
+    "1"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On SLAM the rebuild matched Table 1 exactly: Bradley-Terry 68 of 120 triples and Elo 63 of 120 at K = 2.285.",
+   "display_values": [
+    "68",
+    "120",
+    "63",
+    "2.285",
+    "1"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Bradley-Terry minus the rebuilt paper Elo has a 95% interval of [-0.47, +2.48] points, with Bradley-Terry ahead in 45 of 50 replicates.",
+   "display_values": [
+    "95%",
+    "-0.47",
+    "+2.48",
+    "45",
+    "50"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun in the same locked environment matched 336 of 336 compared fields exactly.",
+   "display_values": [
+    "336"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Not yet run: an other-seed check, a larger bootstrap, and the Glicko and Markov rankers.",
+   "display_values": []
+  }
+ ],
+ "source": {
+  "result": "results/extension/result.json",
+  "result_sha256": "95ef4ebfd4679186be6e84a0eb0704635d15b9629047bbd11ff39f8b519f299c",
+  "validation_checks_passed": 23,
+  "validation_checks": 23,
+  "rerun_matched": true
+ },
+ "battles": 244978,
+ "settings": {
+  "epochs": 30,
+  "k0": 8.0,
+  "average_last": 10,
+  "paper_elo_k": 0.825,
+  "paper_elo_orders": 100
+ },
+ "table1_arena_reported": {
+  "bradley_terry": 0.7729,
+  "elo": 0.6824
+ },
+ "full_data": {
+  "triples": 10714,
+  "preserved": {
+   "bradley_terry": 8281,
+   "paper_elo": 8059,
+   "converged_elo": 8266
+  },
+  "share": {
+   "bradley_terry": 0.7729139443718499,
+   "paper_elo": 0.752193391823782,
+   "converged_elo": 0.771513907037521
+  }
+ },
+ "primary": {
+  "point": -0.0014000373343289185,
+  "ci95": [
+   -0.014353338091093553,
+   0.009829215921889255
+  ],
+  "margin": 0.02,
+  "verdict": "supports H: equivalent within 2 points"
+ },
+ "replicates": [
+  {
+   "replicate": 0,
+   "triples": 10313,
+   "failed": false,
+   "bradley_terry": 0.7277222922524968,
+   "converged_elo": 0.7214195675361195,
+   "paper_elo": 0.7188015126539319
+  },
+  {
+   "replicate": 1,
+   "triples": 10470,
+   "failed": false,
+   "bradley_terry": 0.7257879656160459,
+   "converged_elo": 0.7250238777459408,
+   "paper_elo": 0.7306590257879656
+  },
+  {
+   "replicate": 2,
+   "triples": 10259,
+   "failed": false,
+   "bradley_terry": 0.7104980992299444,
+   "converged_elo": 0.7073788868310752,
+   "paper_elo": 0.7103031484550151
+  },
+  {
+   "replicate": 3,
+   "triples": 10366,
+   "failed": false,
+   "bradley_terry": 0.7480223808605055,
+   "converged_elo": 0.7332625892340343,
+   "paper_elo": 0.7400154350762107
+  },
+  {
+   "replicate": 4,
+   "triples": 10334,
+   "failed": false,
+   "bradley_terry": 0.7329204567447262,
+   "converged_elo": 0.7328236887942713,
+   "paper_elo": 0.7067931101219276
+  },
+  {
+   "replicate": 5,
+   "triples": 10221,
+   "failed": false,
+   "bradley_terry": 0.7063888073574014,
+   "converged_elo": 0.7097152920457881,
+   "paper_elo": 0.701496918109774
+  },
+  {
+   "replicate": 6,
+   "triples": 10245,
+   "failed": false,
+   "bradley_terry": 0.7412396290873597,
+   "converged_elo": 0.736066373840898,
+   "paper_elo": 0.7367496339677891
+  },
+  {
+   "replicate": 7,
+   "triples": 10246,
+   "failed": false,
+   "bradley_terry": 0.7202810853015811,
+   "converged_elo": 0.7174507124731603,
+   "paper_elo": 0.7148155377708374
+  },
+  {
+   "replicate": 8,
+   "triples": 10176,
+   "failed": false,
+   "bradley_terry": 0.7399764150943396,
+   "converged_elo": 0.7379127358490566,
+   "paper_elo": 0.7341784591194969
+  },
+  {
+   "replicate": 9,
+   "triples": 10308,
+   "failed": false,
+   "bradley_terry": 0.7342840512223515,
+   "converged_elo": 0.7347691113698098,
+   "paper_elo": 0.7140085370585952
+  },
+  {
+   "replicate": 10,
+   "triples": 10399,
+   "failed": false,
+   "bradley_terry": 0.7174728339263391,
+   "converged_elo": 0.7215116838157515,
+   "paper_elo": 0.7000673141648236
+  },
+  {
+   "replicate": 11,
+   "triples": 10588,
+   "failed": false,
+   "bradley_terry": 0.7494333207404609,
+   "converged_elo": 0.7526445032111825,
+   "paper_elo": 0.744333207404609
+  },
+  {
+   "replicate": 12,
+   "triples": 10294,
+   "failed": false,
+   "bradley_terry": 0.7482028366038469,
+   "converged_elo": 0.7523800272003108,
+   "paper_elo": 0.7413056149213134
+  },
+  {
+   "replicate": 13,
+   "triples": 10363,
+   "failed": false,
+   "bradley_terry": 0.7304834507382032,
+   "converged_elo": 0.7299044678181994,
+   "paper_elo": 0.715236900511435
+  },
+  {
+   "replicate": 14,
+   "triples": 10454,
+   "failed": false,
+   "bradley_terry": 0.7583700019131433,
+   "converged_elo": 0.756074229959824,
+   "paper_elo": 0.7417256552515783
+  },
+  {
+   "replicate": 15,
+   "triples": 10193,
+   "failed": false,
+   "bradley_terry": 0.7215736289610517,
+   "converged_elo": 0.722064161679584,
+   "paper_elo": 0.7080349259295595
+  },
+  {
+   "replicate": 16,
+   "triples": 10340,
+   "failed": false,
+   "bradley_terry": 0.7364603481624759,
+   "converged_elo": 0.740715667311412,
+   "paper_elo": 0.7330754352030948
+  },
+  {
+   "replicate": 17,
+   "triples": 10136,
+   "failed": false,
+   "bradley_terry": 0.7333267561168114,
+   "converged_elo": 0.7432912391475928,
+   "paper_elo": 0.7231649565903709
+  },
+  {
+   "replicate": 18,
+   "triples": 10359,
+   "failed": false,
+   "bradley_terry": 0.7411912346751617,
+   "converged_elo": 0.7419635099913119,
+   "paper_elo": 0.7365575827782604
+  },
+  {
+   "replicate": 19,
+   "triples": 10339,
+   "failed": false,
+   "bradley_terry": 0.724247993036077,
+   "converged_elo": 0.724247993036077,
+   "paper_elo": 0.7149627623561273
+  },
+  {
+   "replicate": 20,
+   "triples": 10322,
+   "failed": false,
+   "bradley_terry": 0.7199186204223987,
+   "converged_elo": 0.7231156752567331,
+   "paper_elo": 0.7198217399728735
+  },
+  {
+   "replicate": 21,
+   "triples": 10600,
+   "failed": false,
+   "bradley_terry": 0.7072641509433962,
+   "converged_elo": 0.715754716981132,
+   "paper_elo": 0.704811320754717
+  },
+  {
+   "replicate": 22,
+   "triples": 10242,
+   "failed": false,
+   "bradley_terry": 0.6973247412614724,
+   "converged_elo": 0.6934192540519429,
+   "paper_elo": 0.6873657488771724
+  },
+  {
+   "replicate": 23,
+   "triples": 10166,
+   "failed": false,
+   "bradley_terry": 0.6848317922486721,
+   "converged_elo": 0.6792248672044069,
+   "paper_elo": 0.6770607908715326
+  },
+  {
+   "replicate": 24,
+   "triples": 10393,
+   "failed": false,
+   "bradley_terry": 0.7201000673530261,
+   "converged_elo": 0.7216395650918888,
+   "paper_elo": 0.7109592995285288
+  },
+  {
+   "replicate": 25,
+   "triples": 10178,
+   "failed": false,
+   "bradley_terry": 0.7323639221851052,
+   "converged_elo": 0.734328944782865,
+   "paper_elo": 0.7220475535468658
+  },
+  {
+   "replicate": 26,
+   "triples": 10420,
+   "failed": false,
+   "bradley_terry": 0.7193857965451056,
+   "converged_elo": 0.7242802303262956,
+   "paper_elo": 0.722168905950096
+  },
+  {
+   "replicate": 27,
+   "triples": 10471,
+   "failed": false,
+   "bradley_terry": 0.7272466813102856,
+   "converged_elo": 0.7284882055200076,
+   "paper_elo": 0.7228535956451151
+  },
+  {
+   "replicate": 28,
+   "triples": 10294,
+   "failed": false,
+   "bradley_terry": 0.6858364095589664,
+   "converged_elo": 0.6831163784728969,
+   "paper_elo": 0.6714591023897416
+  },
+  {
+   "replicate": 29,
+   "triples": 10137,
+   "failed": false,
+   "bradley_terry": 0.7402584591101904,
+   "converged_elo": 0.7523922264969912,
+   "paper_elo": 0.734832790766499
+  },
+  {
+   "replicate": 30,
+   "triples": 10354,
+   "failed": false,
+   "bradley_terry": 0.7210739810701178,
+   "converged_elo": 0.727834653274097,
+   "paper_elo": 0.7085184469770137
+  },
+  {
+   "replicate": 31,
+   "triples": 10276,
+   "failed": false,
+   "bradley_terry": 0.7108797197353056,
+   "converged_elo": 0.7189567925262749,
+   "paper_elo": 0.7151615414558193
+  },
+  {
+   "replicate": 32,
+   "triples": 10022,
+   "failed": false,
+   "bradley_terry": 0.7165236479744562,
+   "converged_elo": 0.7134304530033926,
+   "paper_elo": 0.703851526641389
+  },
+  {
+   "replicate": 33,
+   "triples": 10335,
+   "failed": false,
+   "bradley_terry": 0.7104983067247218,
+   "converged_elo": 0.7128205128205128,
+   "paper_elo": 0.7112723754233188
+  },
+  {
+   "replicate": 34,
+   "triples": 10379,
+   "failed": false,
+   "bradley_terry": 0.7193371230369014,
+   "converged_elo": 0.7197225166200982,
+   "paper_elo": 0.7039213797090278
+  },
+  {
+   "replicate": 35,
+   "triples": 10308,
+   "failed": false,
+   "bradley_terry": 0.7193441986806364,
+   "converged_elo": 0.7099340318199456,
+   "paper_elo": 0.7083818393480792
+  },
+  {
+   "replicate": 36,
+   "triples": 10146,
+   "failed": false,
+   "bradley_terry": 0.70816085156712,
+   "converged_elo": 0.7175241474472699,
+   "paper_elo": 0.7157500492805047
+  },
+  {
+   "replicate": 37,
+   "triples": 10431,
+   "failed": false,
+   "bradley_terry": 0.7445115521043045,
+   "converged_elo": 0.7458537053015051,
+   "paper_elo": 0.7366503690921292
+  },
+  {
+   "replicate": 38,
+   "triples": 10488,
+   "failed": false,
+   "bradley_terry": 0.731788710907704,
+   "converged_elo": 0.7272120518688024,
+   "paper_elo": 0.7248283752860412
+  },
+  {
+   "replicate": 39,
+   "triples": 10058,
+   "failed": false,
+   "bradley_terry": 0.7205209783257108,
+   "converged_elo": 0.7134619208590177,
+   "paper_elo": 0.719924438258103
+  },
+  {
+   "replicate": 40,
+   "triples": 10369,
+   "failed": false,
+   "bradley_terry": 0.7291927861896036,
+   "converged_elo": 0.7311216124987945,
+   "paper_elo": 0.7127013212460218
+  },
+  {
+   "replicate": 41,
+   "triples": 10307,
+   "failed": false,
+   "bradley_terry": 0.739982536140487,
+   "converged_elo": 0.739982536140487,
+   "paper_elo": 0.7082565246919569
+  },
+  {
+   "replicate": 42,
+   "triples": 10398,
+   "failed": false,
+   "bradley_terry": 0.7256203115983844,
+   "converged_elo": 0.7163877668782458,
+   "paper_elo": 0.7250432775533756
+  },
+  {
+   "replicate": 43,
+   "triples": 10123,
+   "failed": false,
+   "bradley_terry": 0.7093746912970463,
+   "converged_elo": 0.7010767559024005,
+   "paper_elo": 0.6981132075471698
+  },
+  {
+   "replicate": 44,
+   "triples": 10246,
+   "failed": false,
+   "bradley_terry": 0.7522935779816514,
+   "converged_elo": 0.7376537185243022,
+   "paper_elo": 0.7385321100917431
+  },
+  {
+   "replicate": 45,
+   "triples": 10474,
+   "failed": false,
+   "bradley_terry": 0.6877983578384571,
+   "converged_elo": 0.6744319266755776,
+   "paper_elo": 0.6815925147985488
+  },
+  {
+   "replicate": 46,
+   "triples": 10295,
+   "failed": false,
+   "bradley_terry": 0.731617289946576,
+   "converged_elo": 0.731617289946576,
+   "paper_elo": 0.7247207382224381
+  },
+  {
+   "replicate": 47,
+   "triples": 10362,
+   "failed": false,
+   "bradley_terry": 0.7250530785562632,
+   "converged_elo": 0.731615518239722,
+   "paper_elo": 0.7112526539278131
+  },
+  {
+   "replicate": 48,
+   "triples": 10258,
+   "failed": false,
+   "bradley_terry": 0.7326964320530318,
+   "converged_elo": 0.7229479430688244,
+   "paper_elo": 0.7155390914408267
+  },
+  {
+   "replicate": 49,
+   "triples": 10384,
+   "failed": false,
+   "bradley_terry": 0.7284283513097073,
+   "converged_elo": 0.723324345146379,
+   "paper_elo": 0.712153312788906
+  }
+ ],
+ "data_sha256": "d1490527c557f03dbfa2e7941fe1103805b002b93c6614ef2844472688a02e96"
+}

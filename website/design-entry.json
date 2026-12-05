@@ -1,0 +1,9 @@
+{
+ "slug": "study-105",
+ "institution": "University of Michigan",
+ "area": "LLM evaluation: ranking methods for pairwise model battles",
+ "accent": "#5d4037",
+ "type_pairing": "Copperplate headings / Palatino text / Menlo model counts and figures (system stacks)",
+ "archetype": "tournament scoresheet split: question, paper result and our finding beside one saved resample's three-ranker score rows, then the paper half beside our half under setting-named headings, then a resample bench with resample list, evidence sheet, compare picker and export, one 50-resample difference strip against the 2 point margin, then closed disclosures",
+ "signature": "three-ranker score rows: each resample's preserved-triple share for Bradley-Terry, converged Elo and paper Elo as pegs on one walnut rail, with the Bradley-Terry peg as the fixed reference"
+}

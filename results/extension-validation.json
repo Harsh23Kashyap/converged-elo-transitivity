@@ -1,0 +1,244 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/result.json": "95ef4ebfd4679186be6e84a0eb0704635d15b9629047bbd11ff39f8b519f299c",
+  "results/extension/progress.jsonl": "9cd0ff18a4346c3ace1d5da3132c4ae32faad2e7567b30d5a2ba1154bdecafd2",
+  "results/extension-receipt.json.gz": "1ddd5cacb859f32c74a5db5bff650f934e2c1ba1c29d6ee762bb8c2073ad3a2a",
+  "arena (cache)": "1f6c17b02a98d9e65efa6dde0ad0020f2f9c3c2bd96bd5b8c158e86fd3ab5bc9"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "Arena file sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "1f6c17b02a98d9e65efa6dde0ad0020f2f9c3c2bd96bd5b8c158e86fd3ab5bc9"
+  },
+  {
+   "name": "receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "model and battle counts",
+   "ok": true,
+   "detail": "57 models, 244978 battles; recomputed 57, 244978"
+  },
+  {
+   "name": "full-data triple count",
+   "ok": true,
+   "detail": "10714 vs recomputed 10714"
+  },
+  {
+   "name": "full-data Bradley-Terry preserved count",
+   "ok": true,
+   "detail": "8281 vs recomputed 8281"
+  },
+  {
+   "name": "shares equal preserved over triples",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "discordant identity",
+   "ok": true,
+   "detail": "8266 - 8281 vs 22 - 37"
+  },
+  {
+   "name": "discordant counts within bounds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary point estimate",
+   "ok": true,
+   "detail": "-0.0014000373343289185"
+  },
+  {
+   "name": "replicate split: 50 replicates indexed 0 to 49 in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress.jsonl equals the replicate list",
+   "ok": true,
+   "detail": "50 lines"
+  },
+  {
+   "name": "replicate triple counts recomputed",
+   "ok": true,
+   "detail": "50 of 50 compared"
+  },
+  {
+   "name": "replicate Bradley-Terry shares recomputed",
+   "ok": true,
+   "detail": "max abs difference 0"
+  },
+  {
+   "name": "failed flags recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "failed replicate count",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "bootstrap mean of D",
+   "ok": true,
+   "detail": "-0.0006764025995668743"
+  },
+  {
+   "name": "95% percentile interval of D",
+   "ok": true,
+   "detail": "[-0.014353338091093553, 0.009829215921889255]"
+  },
+  {
+   "name": "mechanism check flag",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "name": "verdict follows the coded rule",
+   "ok": true,
+   "detail": "supports H: equivalent within 2 points"
+  },
+  {
+   "name": "secondary interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary count of replicates with Bradley-Terry ahead",
+   "ok": true,
+   "detail": "45 of 50"
+  },
+  {
+   "name": "Table 1 reported values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt stdout matches result.json",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder replicates",
+   "rejected": true,
+   "caught_by": [
+    "replicate split: 50 replicates indexed 0 to 49 in order",
+    "progress.jsonl equals the replicate list",
+    "replicate triple counts recomputed",
+    "replicate Bradley-Terry shares recomputed"
+   ]
+  },
+  {
+   "name": "change one Bradley-Terry score",
+   "rejected": true,
+   "caught_by": [
+    "replicate Bradley-Terry shares recomputed",
+    "bootstrap mean of D"
+   ]
+  },
+  {
+   "name": "drop one replicate (membership change)",
+   "rejected": true,
+   "caught_by": [
+    "replicate split: 50 replicates indexed 0 to 49 in order",
+    "replicate triple counts recomputed",
+    "replicate Bradley-Terry shares recomputed",
+    "bootstrap mean of D",
+    "95% percentile interval of D",
+    "secondary interval",
+    "secondary count of replicates with Bradley-Terry ahead"
+   ]
+  },
+  {
+   "name": "swap ranker labels (label flip)",
+   "rejected": true,
+   "caught_by": [
+    "full-data Bradley-Terry preserved count",
+    "shares equal preserved over triples",
+    "discordant identity",
+    "receipt stdout matches result.json"
+   ]
+  },
+  {
+   "name": "flip a failed flag",
+   "rejected": true,
+   "caught_by": [
+    "failed flags recomputed",
+    "failed replicate count",
+    "bootstrap mean of D",
+    "95% percentile interval of D",
+    "secondary interval",
+    "secondary count of replicates with Bradley-Terry ahead"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.0014000373343289185,
+  "primary_ci95": [
+   -0.014353338091093553,
+   0.009829215921889255
+  ],
+  "triples": 10714,
+  "bradley_terry_preserved": 8281,
+  "replicate_triples": [
+   10313,
+   10470,
+   10259,
+   10366,
+   10334,
+   10221,
+   10245,
+   10246,
+   10176,
+   10308,
+   10399,
+   10588,
+   10294,
+   10363,
+   10454,
+   10193,
+   10340,
+   10136,
+   10359,
+   10339,
+   10322,
+   10600,
+   10242,
+   10166,
+   10393,
+   10178,
+   10420,
+   10471,
+   10294,
+   10137,
+   10354,
+   10276,
+   10022,
+   10335,
+   10379,
+   10308,
+   10146,
+   10431,
+   10488,
+   10058,
+   10369,
+   10307,
+   10398,
+   10123,
+   10246,
+   10474,
+   10295,
+   10362,
+   10258,
+   10384
+  ]
+ },
+ "not_recomputed": "converged Elo and paper Elo ratings are stochastic and not stored, so their preserved counts, replicate shares, log-likelihoods and Kendall tau are checked only through identities and the clean rerun"
+}

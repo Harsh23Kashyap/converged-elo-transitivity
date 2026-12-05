@@ -1,0 +1,168 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the full Chatbot Arena file (57 models, 244,978 battles), 10,714 ordered triples are transitive.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/result.json#/models",
+    "results/extension/result.json#/battles",
+    "results/extension/result.json#/full_data/triples",
+    "results/extension-validation.json#/checks"
+   ],
+   "display_values": [
+    "57",
+    "244,978",
+    "10,714"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Converged Elo preserved 8,266 of 10,714 triples (77.15%); Bradley-Terry, the control, preserved 8,281 of 10,714 (77.29%).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/result.json#/full_data/preserved",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "8,266",
+    "10,714",
+    "77.15%",
+    "8,281",
+    "77.29%"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The difference is -0.14 points, with a bootstrap 95% interval of [-1.44, +0.98] points over 50 of 50 replicates.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/result.json#/primary/point",
+    "results/extension/result.json#/primary/ci95",
+    "results/extension/result.json#/primary/failed_replicates",
+    "results/extension-validation.json#/checks"
+   ],
+   "display_values": [
+    "-0.14",
+    "95%",
+    "-1.44",
+    "+0.98",
+    "50"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The result is inconclusive at the registered precision: the interval sits inside the 2 point margin, but its half-width of 1.21 points is above the 1 point floor.",
+   "label": "actual local execution",
+   "evidence": [
+    "PROTOCOL.md#Analysis plan",
+    "results/extension/result.json#/primary/ci95",
+    "results/extension/result.json#/primary/verdict"
+   ],
+   "display_values": [
+    "2",
+    "1.21",
+    "1"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The two rankings have a Kendall tau of 0.996 and disagree on 59 triples: 22 preserved only by converged Elo and 37 only by Bradley-Terry.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/result.json#/full_data/kendall_tau_converged_vs_bt",
+    "results/extension/result.json#/full_data/discordant"
+   ],
+   "display_values": [
+    "0.996",
+    "59",
+    "22",
+    "37"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The converged Elo ratings reach a Bradley-Terry log-likelihood within about 0.0009% of the maximum.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/result.json#/full_data/log_likelihood",
+    "results/extension/result.json#/mechanism_check_passed"
+   ],
+   "display_values": [
+    "0.0009%"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "With the authors' K = 0.825, our Elo rebuild preserved 8,059 of 10,714 triples (75.22%) against 68.24% in Table 1, so it does not match the paper's Arena Elo setup.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/result.json#/full_data/preserved/paper_elo",
+    "results/extension/result.json#/secondary/table1_arena_reported",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "0.825",
+    "8,059",
+    "10,714",
+    "75.22%",
+    "68.24%",
+    "1"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On SLAM the rebuild matched Table 1 exactly: Bradley-Terry 68 of 120 triples and Elo 63 of 120 at K = 2.285.",
+   "label": "actual local execution",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/baseline-dev"
+   ],
+   "display_values": [
+    "68",
+    "120",
+    "63",
+    "2.285",
+    "1"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Bradley-Terry minus the rebuilt paper Elo has a 95% interval of [-0.47, +2.48] points, with Bradley-Terry ahead in 45 of 50 replicates.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension/result.json#/secondary/bt_minus_paper_elo_ci95",
+    "results/extension/result.json#/secondary/replicates_bt_above_paper_elo"
+   ],
+   "display_values": [
+    "95%",
+    "-0.47",
+    "+2.48",
+    "45",
+    "50"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun in the same locked environment matched 336 of 336 compared fields exactly.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched",
+    "results/rerun.json#/compared"
+   ],
+   "display_values": [
+    "336"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Not yet run: an other-seed check, a larger bootstrap, and the Glicko and Markov rankers.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md#Unrun",
+    "CONTINUATION.md"
+   ],
+   "display_values": []
+  }
+ ]
+}

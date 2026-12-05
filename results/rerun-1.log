@@ -1,0 +1,13 @@
+{
+ "endpoint": "converged_elo share minus bradley_terry share",
+ "point": -0.0014000373343289185,
+ "bootstrap_mean": -0.0006764025995668743,
+ "ci95": [
+  -0.014353338091093553,
+  0.009829215921889255
+ ],
+ "margin": 0.02,
+ "failed_replicates": 0,
+ "verdict": "supports H: equivalent within 2 points"
+}
+exit 0
