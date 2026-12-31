@@ -8,22 +8,27 @@
   <meta name="description" content="An independent rebuild of the transitive-triple test in Ranking Unraveled, with Elo run to convergence on the Chatbot Arena battles.">
   <script type="module" crossorigin src="/converged-elo-transitivity/assets/main-CDJuZGAb.js"></script>
   <link rel="stylesheet" crossorigin href="/converged-elo-transitivity/assets/main-CPuRaZWh.css">
+<style>
+@media (max-width: 500px) {
+  main code { word-break: break-all; }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <p class="masthead-line">Independent study of Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
-      <p>The saved results could not load. Check your connection and try again.</p>
+      <p>The saved Arena comparisons didn’t load. Check your connection, then retry.</p>
       <button id="retry" type="button">Retry</button>
     </div>
     <div id="app" hidden></div>
   </main>
   <footer>
-    <p>Built by Harsh Kashyap.</p>
+    <p>Arena analysis and replay by Harsh Kashyap.</p>
     <p>An independent study of Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat; not affiliated with or endorsed by its authors.</p>
   </footer>
 </body>
