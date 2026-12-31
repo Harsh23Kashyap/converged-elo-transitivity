@@ -2,9 +2,12 @@
 
 A reproduction and one extension of Table 1 in "Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat" (Daynauth, Clarke, Flautner, Tang and Mars, arXiv 2411.14483v2). The paper scores ranking methods by the share of transitive triples a ranking keeps.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/converged-elo-transitivity/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/converged-elo-transitivity)
+
 ## Question
 
-If Elo is run to convergence, so match order no longer matters, does its gap to Bradley-Terry on this metric close?
+How closely does multi-pass Elo match Bradley–Terry on the share of transitive triples preserved?
 
 ## Finding
 
@@ -57,4 +60,4 @@ Each claim in `CLAIMS.md` and `claims.json` carries one label: `actual local exe
 
 Our code is MIT (`LICENSE`). The paper and its battle files belong to their authors; the repository has no license, so none of its code is copied here and only aggregate counts are published. See `DATA_AND_LICENSES.md`, `THIRD_PARTY_NOTICES.md` and `SOURCES.md`.
 
-This work was done with AI assistance, and every number here comes from a local run. It is not affiliated with or endorsed by the paper's authors or the University of Michigan.
+The results come from the recorded local runs. It is not affiliated with or endorsed by the paper's authors or the University of Michigan.

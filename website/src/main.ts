@@ -65,9 +65,9 @@ function render(data: Site): void {
   <section class="opening stack-grid" aria-labelledby="q">
     <div class="opening-text">
       <p class="eyebrow">Table 1 of Ranking Unraveled, Chatbot Arena battles</p>
-      <h1 id="q">Does Elo catch up with Bradley-Terry once match order stops mattering?</h1>
+      <h1 id="q">How closely does multi-pass Elo match Bradley–Terry?</h1>
       <p class="lede">The paper counts how many transitive triples of models a ranking keeps in order. On Chatbot Arena, Table 1 reports that Bradley-Terry keeps ${pct(data.table1_arena_reported.bradley_terry)} and Elo ${pct(data.table1_arena_reported.elo)}, and the authors tie the gap to Elo's dependence on the order of the games.</p>
-      <p>We ran Elo with a shrinking step over many shuffled passes, so that order no longer matters, on the same ${int(fd.triples)} triples.</p>
+      <p>We ran Elo with a shrinking step size over repeated shuffled passes and evaluated it on the same ${int(fd.triples)} triples.</p>
       ${claim(data, "C2")}
       ${claim(data, "C4")}
       <p><a class="action" href="#bench">Open the resample bench</a></p>
