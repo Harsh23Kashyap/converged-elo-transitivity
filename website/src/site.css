@@ -106,3 +106,12 @@ details { border: 1px solid var(--hair); border-radius: 6px; background: var(--r
 details > *:not(summary) { max-width: 68ch; }
 summary { display: flex; align-items: center; cursor: pointer; font-weight: 600; }
 details[open] { padding-bottom: 1rem; }
+
+.phone-resample { display: none; }
+
+@media (max-width: 40rem) {
+  #strip { min-width: 0; }
+  #strip .tick-label { font-size: 29px; }
+  #strip .strip-axis-title { display: none; }
+  .phone-resample { display: block; font-size: 0.875rem; margin: 0.375rem 0; }
+}

@@ -139,7 +139,8 @@ function render(data: Site): void {
   <section class="chart-section" aria-labelledby="chart-h">
     <h2 id="chart-h">Converged Elo minus Bradley-Terry across ${reps.length} Arena resamples</h2>
     <p class="measure">Each dot is one resample's difference D in percentage points. The dashed lines are the ${(100 * data.primary.margin).toFixed(0)} point equivalence margin either side of zero; the bar is the bootstrap 95% interval, ${pts(data.primary.ci95[0])} to ${pts(data.primary.ci95[1])}. The filled dot is the resample open in the bench.</p>
-    <div class="scroll-region" role="region" aria-label="Difference chart" tabindex="0"><svg id="strip" viewBox="0 0 720 150" role="img" aria-labelledby="strip-title"><title id="strip-title">Dot strip of D for ${reps.length} resamples, all inside the margin</title></svg></div>
+    <div class="scroll-region" role="region" aria-label="Difference chart" tabindex="0"><svg id="strip" viewBox="0 0 720 170" role="img" aria-labelledby="strip-title"><title id="strip-title">Dot strip of D for ${reps.length} resamples, all inside the margin</title></svg></div>
+    <p class="phone-resample" id="phone-resample"></p>
   </section>
 
   <section class="details" aria-label="Methods, limits and sources">
@@ -188,7 +189,7 @@ function render(data: Site): void {
     <line class="margin" x1="${sx(data.primary.margin)}" x2="${sx(data.primary.margin)}" y1="16" y2="110"/>
     <rect class="ci" x="${sx(data.primary.ci95[0])}" y="92" width="${sx(data.primary.ci95[1]) - sx(data.primary.ci95[0])}" height="6"/>
     <line class="zero" x1="${sx(0)}" x2="${sx(0)}" y1="16" y2="110"/>
-    <text class="tick-label" x="${W - 20}" y="148" text-anchor="end">D, percentage points</text>
+    <text class="tick-label strip-axis-title" x="${W - 20}" y="158" text-anchor="end">D, percentage points</text>
     ${reps.map((r, i) => `<circle class="dot" data-dot="${r.replicate}" cx="${sx(r.converged_elo - r.bradley_terry)}" cy="${24 + (i % 6) * 11}" r="4.5"/>`).join("")}`);
 
   function show(n: number): void {
@@ -196,6 +197,7 @@ function render(data: Site): void {
     const r = byId(n);
     const o = other();
     sheetTitle.textContent = `Resample ${n}`;
+    app.querySelector("#phone-resample")!.textContent = `Selected resample ${n}: ${pts(r.converged_elo - r.bradley_terry)} percentage points`;
     sheetRows.innerHTML = rows(r, lo, hi, `Resample ${n}: Bradley-Terry ${pct(r.bradley_terry)}, converged Elo ${pct(r.converged_elo)}, paper Elo setting ${pct(r.paper_elo)}`);
     facts.innerHTML = `
       <dt>Transitive triples</dt><dd class="fig">${int(r.triples)}</dd>
